@@ -6,6 +6,7 @@ Logging!
     \\\\Device IP Address\c$\Data\Users\DefaultAccount\Documents  
  Use IoTDashboard to open the Remote Share. 
 
+## Logged Data
 When in logging mode, press [Start Logging] to start, the display you get is:
 
 119   MOVEMENT,OPTICAL,KEYS,BAROMETRIC_PRESSURE,HUMIDITY,IR_SENSOR  
@@ -14,20 +15,20 @@ When in logging mode, press [Start Logging] to start, the display you get is:
 119 3 [83]  (94) 1515180000151515  
 119 4 [83]  (95) 1515190000151515  
 
-## The First column 
+### The First column 
 Is the bit mask in decimal, which determines which sensors are enabled. This is set as a hex in the "Sensors Bit Mask[hex]" textbox. In this case 77h = 119  
 See ["The Running App"](https://github.com/djaus2/CC2650SensorTag-CE/issues/1) Issue for a view of the textbox.
 
-## The second column
+### The second column
 Is the log entry number.
 
-## The third column
+### The third column
 Is
 
-## The fourth column
+### The fourth column
 Is the total number of updates per 15 seconds (sum of all), typically 95
 
-## The fifth column
+### The fifth column
 Is the individual update counts, combined as a long number.   
 Each sensor uses two digits: eg 1515190000151515 = 15,15,19,00,N/A,15,15,15  
 The digits in pairs from the left are:
@@ -47,7 +48,7 @@ The digits in pairs from the left are:
 * IR Sensor updates
  Typically 15 (1 update per second) 
 
-** Note:
+## Note:
 These values are update counts not actual values. Received data is validated according to:
 * Must have the required number of bytes for the specific sensor data.
 * Can't be zeroes unless its luminosity or key presses.
