@@ -18,7 +18,7 @@ Is the bit mask in decimal, which determines which sensors are enabled. This is 
 See ["The Running App"](https://github.com/djaus2/CC2650SensorTag-CE/issues/1) Issue for a view of the textbox.
 
 ## The second column
-Is the log entry number
+Is the log entry number.
 
 ## The third column
 Is
