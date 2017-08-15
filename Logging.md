@@ -27,24 +27,24 @@ Is
 Is the total number of updates per 15 seconds (sum of all), typically 95
 
 ## The fifth column
-Is the individual update counts a combined as long number. Each sensor uses two digits.
-eg 1515190000151515 = 15,15,19,00,N/A,15,15,15
+Is the individual update counts, combined as a long number.   
+Each sensor uses two digits: eg 1515190000151515 = 15,15,19,00,N/A,15,15,15  
 The digits in pairs from the left are:
 * Timer counts 
-** = 15 as period 15 seconds
+ = 15 as period 15 seconds
 * Movement updates
-** Typically 15 (1 update per second) 
+ Typically 15 (1 update per second) 
 * Luminosity updates
-** Typically 19 (as default update rate for luminosity) is higher)
+ Typically 19 (as default update rate for luminosity) is higher)
 * Button presses
-** Normally zero if you press either or run a magnet past the left hand one) you will get two counts (pressed and unpressed),
+ Normally zero if you press either or run a magnet past the left hand one) you will get two counts (pressed and unpressed),
 * N/A As in bit mask is for a sensor input
 * Barometric Pressure updates
-** Typically 15 (1 update per second) 
+ Typically 15 (1 update per second) 
 * Humidity updates
-** Typically 15 (1 update per second) 
+ Typically 15 (1 update per second) 
 * IR Sensor updates
-** Typically 15 (1 update per second) 
+ Typically 15 (1 update per second) 
 
 Note that these values are update counts not actual values. Received data is validated according to:
 * Must have the required number of bytes for the specific sensor data.
