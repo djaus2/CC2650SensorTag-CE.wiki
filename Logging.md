@@ -47,7 +47,8 @@ The digits in pairs from the left are:
 * IR Sensor updates
  Typically 15 (1 update per second) 
 
-Note that these values are update counts not actual values. Received data is validated according to:
+** Note:
+These values are update counts not actual values. Received data is validated according to:
 * Must have the required number of bytes for the specific sensor data.
 * Can't be zeroes unless its luminosity or key presses.
 
