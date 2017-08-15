@@ -12,7 +12,7 @@ The sensor bits are defined in the following enum:
         KEYS,      =10h
         OPTICAL,   =20h
         MOVEMENT,  =40h
-        REGISTERS,
+        REGISTERS,     N/A
         NOTFOUND
     }
     
