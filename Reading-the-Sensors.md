@@ -6,12 +6,12 @@ The sensor bits are defined in the following enum:
     public enum SensorIndexes
     {
         IR_SENSOR,  =1h
-        HUMIDITY,  =2h
+        HUMIDITY,   =2h
         BAROMETRIC_PRESSURE, =4h
         IO_SENSOR,   N/A as is tag input
-        KEYS,  =10h
-        OPTICAL, =20h
-        MOVEMENT, 40h
+        KEYS,      =10h
+        OPTICAL,   =20h
+        MOVEMENT,  =40h
         REGISTERS,
         NOTFOUND
     }
