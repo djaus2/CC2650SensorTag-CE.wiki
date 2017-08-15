@@ -1,4 +1,4 @@
-## BitMask
+## The BitMask
 You set which sensors to read (or log) through the BitMask. If Iterate is not check then the sensors in eth bit mask are all enabled for automatic updates (when values change) at the same time. If iterate is used then selected sensors are read in a round robin fashion.
 
 The sensor bits are defined in the following enum:  
