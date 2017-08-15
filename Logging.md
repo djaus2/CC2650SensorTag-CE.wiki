@@ -3,7 +3,7 @@ Logging!
 * A log entry is entered every 15 seconds (4 per minute). The screen is cleared after about a screen full of data.  The screen entries are placed in reverse order, the last is at the top.
 * The log is also  written to a file but entries are saved and written in bulk once per minute, as an appendage.
 ** Log file is at: [\\<Device IP Address>\c$\Data\Users\DefaultAccount\Documents](\\<Device IP Address>\c$\Data\Users\DefaultAccount\Documents)
-** Use **IoTDashboard ** to open Remote Share. 
+** Use *IoTDashboard * to open Remote Share. 
 
 When in logging mode, press [Start Logging] to start, the display you get is:
 
@@ -14,7 +14,7 @@ When in logging mode, press [Start Logging] to start, the display you get is:
 119 4 [83]  (95) 1515190000151515  
 
 ## The First column 
-Is the bit mask in decimal, which determines which sensors are enabled. This is set as a hex in the "Sensors Bit Mask[hex] textbox. In this case 77h = 119  
+Is the bit mask in decimal, which determines which sensors are enabled. This is set as a hex in the "Sensors Bit Mask[hex]" textbox. In this case 77h = 119  
 See ["The Running App"](https://github.com/djaus2/CC2650SensorTag-CE/issues/1) Issue for a view of the textbox.
 
 ## The second column
