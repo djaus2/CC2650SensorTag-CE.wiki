@@ -22,7 +22,8 @@ Is
 ## The fourth column
 Is the total number of updates per 15 seconds (sum of all), typically 95
 
-## The fifth column is the individual update counts a combined as long number. Each sensor uses two digits.
+## The fifth column
+Is the individual update counts a combined as long number. Each sensor uses two digits.
 eg 1515190000151515 = 15,15,19,00,N/A,15,15,15
 The digits in pairs from the left are:
 * Timer counts 
