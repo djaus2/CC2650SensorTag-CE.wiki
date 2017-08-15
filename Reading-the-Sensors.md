@@ -8,7 +8,7 @@ The sensor bits are defined in the following enum:
         IR_SENSOR,  =1h
         HUMIDITY,  =2h
         BAROMETRIC_PRESSURE, =4h
-        IO_SENSOR,   Is output
+        IO_SENSOR,   N/A as is tag input
         KEYS,  =10h
         OPTICAL, =20h
         MOVEMENT, 40h
@@ -16,5 +16,8 @@ The sensor bits are defined in the following enum:
         NOTFOUND
     }
     
-So 77h is bit mask for all.
-1 would just be IR_SENSOR etc.
+So 77h is bit mask for all.  
+1 would just be IR_SENSOR  
+3 = 2 + 1 = IR_SENSOR and HUMIDITY  
+21h = 20h + 1 = IR_SENSOR and OPTICAL (Luminosity)  
+etc.  
