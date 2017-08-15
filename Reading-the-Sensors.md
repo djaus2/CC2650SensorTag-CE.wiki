@@ -16,7 +16,7 @@ The sensor bits are defined in the following enum:
         NOTFOUND
     }
     
-So 77h is bit mask for all.  
+So 77h is bit mask for all sensors.  
 1 would just be IR_SENSOR  
 3 = 2 + 1 = IR_SENSOR and HUMIDITY  
 21h = 20h + 1 = IR_SENSOR and OPTICAL (Luminosity)  
