@@ -35,7 +35,7 @@ The digits in pairs from the left are:
 * Movement updates
  Typically 15 (1 update per second) 
 * Luminosity updates
- Typically 19 (as default update rate for luminosity) is higher)
+ Typically 19 (as default update rate for luminosity is higher)
 * Button presses
  Normally zero if you press either or run a magnet past the left hand one) you will get two counts (pressed and unpressed),
 * N/A As in bit mask is for a sensor input
