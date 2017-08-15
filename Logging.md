@@ -21,7 +21,7 @@ See ["The Running App"](https://github.com/djaus2/CC2650SensorTag-CE/issues/1) I
 Is the log entry number.
 
 ### The third column
-Is
+Is the current Battery Level
 
 ### The fourth column
 Is the total number of updates per 15 seconds (sum of all), typically 95
