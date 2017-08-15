@@ -21,3 +21,7 @@ So 77h is bit mask for all sensors.
 3 = 2 + 1 = IR_SENSOR and HUMIDITY  
 21h = 20h + 1 = IR_SENSOR and OPTICAL (Luminosity)  
 etc.  
+
+## Reading Sensors
+Whilst not in Logging Mode and a SensorTag has been connected through its advertisement, press [Read Sensors]  
+See 
