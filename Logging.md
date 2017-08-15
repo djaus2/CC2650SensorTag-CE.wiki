@@ -48,6 +48,7 @@ The digits in pairs from the left are:
 Note that these values are update counts not actual values. Received data is validated according to:
 * Must have the required number of bytes for the specific sensor data.
 * Can't be zeroes unless its luminosity or key presses.
+
 If received data is invalid, then the update isn't counted.
 
 
