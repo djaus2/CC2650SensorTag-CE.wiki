@@ -2,8 +2,9 @@ Logging!
 
 * A log entry is entered every 15 seconds (4 per minute). The screen is cleared after about a screen full of data.  The screen entries are placed in reverse order, the last is at the top.
 * The log is also  written to a file but entries are saved and written in bulk once per minute, as an appendage.
-** Log file is at: [\\<Device IP Address>\c$\Data\Users\DefaultAccount\Documents](\\<Device IP Address>\c$\Data\Users\DefaultAccount\Documents)
-** Use *IoTDashboard * to open Remote Share. 
+** Log file is at:  
+[\\<Device IP Address>\c$\Data\Users\DefaultAccount\Documents](\\Device IP Address\c$\Data\Users\DefaultAccount\Documents)
+** Use IoTDashboard to open the Remote Share. 
 
 When in logging mode, press [Start Logging] to start, the display you get is:
 
