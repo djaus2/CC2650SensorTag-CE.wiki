@@ -14,7 +14,8 @@ When in logging mode, press [Start Logging] to start, the display you get is:
 119 4 [83]  (95) 1515190000151515  
 
 ## The First column 
-Is the bit mask in decimal, which determines which sensors are enabled. This si set as a hex in the "Sensors Bit Mask[hex] textbox. In this case 77h = 119
+Is the bit mask in decimal, which determines which sensors are enabled. This is set as a hex in the "Sensors Bit Mask[hex] textbox. In this case 77h = 119  
+See ["The Running App"](https://github.com/djaus2/CC2650SensorTag-CE/issues/1) Issue for a view of the textbox.
 
 ## The second column
 Is the log entry number
@@ -30,20 +31,20 @@ Is the individual update counts a combined as long number. Each sensor uses two 
 eg 1515190000151515 = 15,15,19,00,N/A,15,15,15
 The digits in pairs from the left are:
 * Timer counts 
-** = 15 as 15 seconds
+** = 15 as period 15 seconds
 * Movement updates
-** Typically 15 (1 per second) 
+** Typically 15 (1 update per second) 
 * Luminosity updates
 ** Typically 19 (as default update rate for luminosity) is higher)
 * Button presses
 ** Normally zero if you press either or run a magnet past the left hand one) you will get two counts (pressed and unpressed),
-* N/A As in bit mask is a sensor input
+* N/A As in bit mask is for a sensor input
 * Barometric Pressure updates
-** Typically 15
+** Typically 15 (1 update per second) 
 * Humidity updates
-** Typically 15
+** Typically 15 (1 update per second) 
 * IR Sensor updates
-** Typically 15
+** Typically 15 (1 update per second) 
 
 Note that these values are update counts not actual values. Received data is validated according to:
 * Must have the required number of bytes for the specific sensor data.
