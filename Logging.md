@@ -2,13 +2,16 @@ Logging!
 
 * A log entry is entered every 15 seconds (4 per minute). The screen is cleared after about a screen full of data.  The screen entries are placed in reverse order, the last is at the top.
 * The log is also  written to a file but entries are saved and written in bulk once per minute, as an appendage.
-** Log file is at: \\<Device IP Address>\c$\Data\Users\DefaultAccount\Documents
-** Use **IoTDashboard ** to open Remote ShareWhen in logging mode, press [Start Logging] to start, the display you get is:
-119   MOVEMENT,OPTICAL,KEYS,BAROMETRIC_PRESSURE,HUMIDITY,IR_SENSOR
-119 1 [83]  (100) 1515190000151515
-119 2 [83]  (95) 1515190000151515
-119 3 [83]  (94) 1515180000151515
-119 4 [83]  (95) 1515190000151515
+** Log file is at: [\\<Device IP Address>\c$\Data\Users\DefaultAccount\Documents](\\<Device IP Address>\c$\Data\Users\DefaultAccount\Documents)
+** Use **IoTDashboard ** to open Remote Share. 
+
+When in logging mode, press [Start Logging] to start, the display you get is:
+
+119   MOVEMENT,OPTICAL,KEYS,BAROMETRIC_PRESSURE,HUMIDITY,IR_SENSOR  
+119 1 [83]  (100) 1515190000151515  
+119 2 [83]  (95) 1515190000151515  
+119 3 [83]  (94) 1515180000151515  
+119 4 [83]  (95) 1515190000151515  
 
 ## The First column 
 Is the bit mask in decimal, which determines which sensors are enabled. This si set as a hex in the "Sensors Bit Mask[hex] textbox. In this case 77h = 119
@@ -35,12 +38,16 @@ The digits in pairs from the left are:
 * Button presses
 ** Normally zero if you press either or run a magnet past the left hand one) you will get two counts (pressed and unpressed),
 * N/A As in bit mask is a sensor input
-* Barometric Pressure
+* Barometric Pressure updates
 ** Typically 15
-* Humidity
+* Humidity updates
 ** Typically 15
-* IR Sensor
+* IR Sensor updates
 ** Typically 15
+
+Note that these values are update counts not actual values. Received data is validated according to:
+* Must have the required number of bytes for the specific sensor data.
+* Can't be zeroes unless its luminosity or key presses.
 
 
 
