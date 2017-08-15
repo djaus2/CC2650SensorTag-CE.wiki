@@ -1,5 +1,3 @@
-Logging!
-
 * A log entry is entered every 15 seconds (4 per minute). The screen is cleared after about a screen full of data.  The screen entries are placed in reverse order, the last is at the top.
 * The log is also  written to a file but entries are saved and written in bulk once per minute, as an appendage.  
  Log file is at:  
@@ -55,7 +53,7 @@ These values are update counts not actual values. Received data is validated acc
 
 If received data is invalid, then the update isn't counted.
 
-
+See [View of the running app in Logging Mode](https://github.com/djaus2/CC2650SensorTag-CE/issues/2)
 
 
 
